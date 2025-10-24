@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "products": "Mahsulotlar",
+    "news": "Yangiliklar",
+    "contacts": "Aloqa"
+  },
+  "hero": {
+    "title": "Zamonaviy ishlab chiqarish texnologiyalari",
+    "subtitle": "Sifat va innovatsiyalar bilan kelajakni qurish",
+    "cta": "Batafsil ma'lumot"
+  },
+  "about": {
+    "title": "Biz haqimizda",
+    "history": "Kompaniya tarixi",
+    "team": "Bizning jamoa",
+    "technologies": "Texnologiyalar",
+    "projects": "Joriy loyihalar",
+    "investors": "Investorlar uchun"
+  },
+  "products": {
+    "title": "Mahsulotlar katalogi",
+    "filterByCategory": "Kategoriya bo'yicha",
+    "filterByPrice": "Narx bo'yicha",
+    "allCategories": "Barcha kategoriyalar",
+    "viewDetails": "Batafsil",
+    "specifications": "Texnik xususiyatlar",
+    "price": "Narx",
+    "category": "Kategoriya"
+  },
+  "news": {
+    "title": "Yangiliklar va voqealar",
+    "readMore": "To'liq o'qish",
+    "latest": "Oxirgi yangiliklar"
+  },
+  "contacts": {
+    "title": "Biz bilan bog'laning",
+    "address": "Manzil",
+    "phone": "Telefon",
+    "email": "Elektron pochta",
+    "formTitle": "Xabar yuborish",
+    "name": "Ismingiz",
+    "message": "Xabar",
+    "send": "Yuborish",
+    "success": "Xabaringiz muvaffaqiyatli yuborildi!",
+    "error": "Xatolik yuz berdi. Qaytadan urinib ko'ring.",
+    "telegram": "Telegram orqali bog'laning"
+  },
+  "footer": {
+    "about": "O'zbekistonning yetakchi ishlab chiqarish kompaniyasi",
+    "quickLinks": "Tezkor havolalar",
+    "followUs": "Ijtimoiy tarmoqlar",
+    "rights": "Barcha huquqlar himoyalangan"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik",
+    "close": "Yopish"
+  }
+}
